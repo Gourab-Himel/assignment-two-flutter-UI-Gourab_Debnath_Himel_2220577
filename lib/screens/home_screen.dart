@@ -28,7 +28,7 @@ class _HomeScreenState extends State<HomeScreen> {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            // Header row: Avatar initials + Greeting + Notification button
+           
             Row(
               children: [
                 const CircleAvatar(
@@ -88,7 +88,7 @@ class _HomeScreenState extends State<HomeScreen> {
 
             const SizedBox(height: 18),
 
-            // Week strip (Mon 9 .. Sun 15)
+            
             Row(
               mainAxisAlignment: MainAxisAlignment.spaceBetween,
               children: List.generate(_days.length, (index) {
@@ -213,7 +213,7 @@ class _HomeScreenState extends State<HomeScreen> {
 
             const SizedBox(height: 22),
 
-            // Due soon section
+            
             Row(
               mainAxisAlignment: MainAxisAlignment.spaceBetween,
               children: const [
